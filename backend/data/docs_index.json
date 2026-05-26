@@ -1,0 +1,54 @@
+{
+  "0e1b101f": {
+    "doc_id": "0e1b101f",
+    "filename": "01-LangChain使用概述.pdf",
+    "format": "pdf",
+    "size_bytes": 8416019,
+    "pages": 34,
+    "uploaded_at": "2026-05-26T04:45:10.627498+00:00",
+    "status": "indexed",
+    "language": "ch",
+    "enable_formula": true,
+    "enable_table": true,
+    "upload_filename": "0e1b101f_01-LangChain使用概述.pdf"
+  },
+  "8ac2f56f": {
+    "doc_id": "8ac2f56f",
+    "filename": "02_SR 教育-第二章.pdf",
+    "format": "pdf",
+    "size_bytes": 4547688,
+    "pages": 40,
+    "uploaded_at": "2026-05-26T04:50:47.386604+00:00",
+    "status": "indexed",
+    "language": "ch",
+    "enable_formula": true,
+    "enable_table": true,
+    "upload_filename": "8ac2f56f_02_SR 教育-第二章.pdf"
+  },
+  "4c891b2f": {
+    "doc_id": "4c891b2f",
+    "filename": "02_SR 教育-第二章.pdf",
+    "format": "pdf",
+    "size_bytes": 4547688,
+    "pages": 40,
+    "uploaded_at": "2026-05-26T05:28:24.559686+00:00",
+    "status": "indexed",
+    "language": "ch",
+    "enable_formula": true,
+    "enable_table": true,
+    "upload_filename": "4c891b2f_02_SR 教育-第二章.pdf"
+  },
+  "cdbf3094": {
+    "doc_id": "cdbf3094",
+    "filename": "04-LangChain使用之Memory.pdf",
+    "format": "pdf",
+    "size_bytes": 2645164,
+    "pages": 31,
+    "uploaded_at": "2026-05-26T05:31:07.320219+00:00",
+    "status": "indexed",
+    "language": "ch",
+    "enable_formula": true,
+    "enable_table": true,
+    "upload_filename": "cdbf3094_04-LangChain使用之Memory.pdf"
+  }
+}
